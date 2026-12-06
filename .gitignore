@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.fusion_lock_owned
+*.session
+# saídas grandes do fatiador: guarde em revisoes/ só o G-code que um teste lê
+*.gcode
+!revisoes/**/*.gcode
+# rascunhos locais
+scratch/
+.claude/settings.local.json
